@@ -8,3 +8,4 @@ The program is written in Java, and it was compressed as a complete Eclipse proj
 [Catalogue Entries] (Catalogue-entries)
 
 [Queries used to Extract Data] (https://github.com/KarinBecker/LODCubeSurvey/tree/master/LODExtraction/FinalConstructQueries.txt)
+These are the queries used to query for qb:constructs in the original triple repositories. Details on the constructs of interest can be found in the [paper] (https://github.com/KarinBecker/LODCubeSurvey/blob/master/ISWC2015Submission.pdf). 

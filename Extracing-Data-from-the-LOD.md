@@ -1,7 +1,9 @@
 This page contain information on how the data was collected from the LOD.
 
 [Code Project] (https://github.com/KarinBecker/LODCubeSurvey/tree/master/ExtractorCode/peacebuilding_threads.zip)
-This is the code to iterate through the LOD. It takes a set of endpoints/graphs, a set of queries, and output triples. The program is written in Java, and it was compressed as a complete Eclipse project. All files are provided together with the source code, including the files with the endpoints, graphnames and queries used to extract data.
+This is the code to iterate through the LOD. It takes a set of endpoints/graphs, a set of queries, and output triples in a csv format. Then, this file can be aloaded into any triple store.
+
+The program is written in Java, and it was compressed as a complete Eclipse project. All files are provided together with the source code, including the files with the endpoints, graphnames and queries used to extract data used in this survey.
 
 [Catalogue Entries] (Catalogue-entries)
 

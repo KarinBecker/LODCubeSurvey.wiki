@@ -1,4 +1,4 @@
-This is the data dumps that resulted from our LOD Extraction Procedure as of April 2015.
+Thaese are the data dumps that resulted from our LOD Extraction Procedure as of April 28th 2015.
 
 [Data related to Eurostat] (https://github.com/KarinBecker/LODCubeSurvey/tree/master/Data/neweurostat.ttl.zip)
 

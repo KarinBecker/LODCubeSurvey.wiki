@@ -1,4 +1,4 @@
-The two files below contain Mannheim Catalogue entries that were extracted using a crawler. The tags used were "cormat-cube" and "governamental. As of late March 2015, there were 114 entries. The two files bellow indicate the entry, the sparql endpoint (or alternative method), graph names, and whether the entry was fully operational.
+The two files below contain the Mannheim Catalogue entries that were extracted using a crawler. The tags used were "format-cube" and "governamental". As of late March 2015, there were 114 entries. The two files bellow indicate the catalogue entry, the sparql endpoint (or alternative method), graph names, and whether the entry was fully operational (possibly with the workarounds).
 
 [Open community entries] (https://github.com/KarinBecker/LODCubeSurvey/blob/master/LODExtraction/OpenCommunityEntries.xlsx).
 These correspond to 83 entries of the catalogue, all of them corresponding to the sparql enpoint http://opendatacommunities.org/sparql. 

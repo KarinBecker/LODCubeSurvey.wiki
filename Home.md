@@ -5,3 +5,5 @@ This wiki provides accompanying material for the paper [A Quantitative Survey on
 [Procedures to Collect Data From the LOD] (Extracing-Data-from-the-LOD)
 
 [Data extracted from the LOD] (LOD-Data-Extracted)
+
+[Metrics and results] (Survey-Queries-and-Results)
